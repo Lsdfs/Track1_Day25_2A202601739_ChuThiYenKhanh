@@ -1,31 +1,31 @@
 # Mô phỏng kiểm chứng stakeholder
 
-Date: 2026-08-27  
+Ngày: 27/08/2026  
 Mục đích: kiểm tra giả thuyết sản phẩm, kênh và One-Pager trước khi tiếp cận thật. Đây là mô phỏng, không phải bằng chứng khách hàng hay partner thật.
 
 ## Mô phỏng merchant
 
-| Persona | Context | Response to offer | Objection | Change made |
+| Persona | Bối cảnh | Phản hồi về đề xuất | Băn khoăn | Điều chỉnh sản phẩm |
 |---|---|---|---|---|
-| Owner, fashion shop | 120 tickets/week; Zalo OA peak 20:00–22:00 | Wants faster answers for shipping and returns | Does not want the bot to approve refunds | Route refunds to human; add explicit guardrail |
-| Operations lead, cosmetics shop | 180 tickets/week; frequent COD questions | Values order-status lookup and a single inbox | Needs staff to see escalations immediately | Add Zalo OA/Haravan handoff and conversation summary |
-| Founder, home-goods shop | 90 tickets/week; two support staff | Will pay only for resolved tickets | Wants a spending cap | Use outcome pricing, $0.99/resolved ticket; set monthly cap/alerts |
+| Chủ shop thời trang | 120 ticket/tuần; Zalo OA đông lúc 20:00–22:00 | Muốn phản hồi nhanh về giao hàng và đổi trả | Không muốn bot tự duyệt hoàn tiền | Chuyển yêu cầu hoàn tiền sang người thật; thêm guardrail rõ ràng |
+| Quản lý vận hành shop mỹ phẩm | 180 ticket/tuần; nhiều câu hỏi COD | Cần tra cứu đơn hàng và một inbox thống nhất | Nhân viên phải thấy ngay ticket được chuyển tiếp | Thêm handoff qua Zalo OA/Haravan và tóm tắt hội thoại |
+| Founder shop đồ gia dụng | 90 ticket/tuần; 2 nhân viên CSKH | Chỉ trả tiền khi ticket được giải quyết | Cần giới hạn chi tiêu | Tính phí theo ticket giải quyết ($0.99) và đặt cảnh báo/giới hạn tháng |
 
 ## Mô phỏng partner: Haravan
 
-**Partner viewpoint:** a partner wants new merchant value without more implementation/support burden.  
-**Offer tested:** preconfigured support agent for shipping, returns, COD and order status; partner receives a repeatable merchant onboarding playbook and support-handling dashboard.  
-**Decision:** proceed to real outreach only after a 3-merchant pilot brief and data-processing terms are ready.  
-**Owner / deadline:** Founder — 2026-09-15.
+**Góc nhìn partner:** cần tăng giá trị cho merchant nhưng không muốn tăng gánh nặng triển khai hay hỗ trợ.  
+**Đề xuất được kiểm tra:** AI agent dựng sẵn cho giao hàng, đổi trả, COD và tra cứu đơn; partner nhận playbook onboarding merchant có thể lặp lại và dashboard theo dõi ticket.  
+**Quyết định mô phỏng:** chỉ tiếp cận thật sau khi chuẩn bị brief pilot 3 merchant và điều khoản xử lý dữ liệu.  
+**Người phụ trách / hạn:** Founder — 15/09/2026.
 
 ## Mô phỏng stranger test
 
-Two independent-reader personas read the one-pager for two minutes.
+Hai persona người đọc độc lập đọc One-Pager trong hai phút.
 
-| Question | Reader result | Follow-up question |
+| Câu hỏi | Kết quả đọc | Câu hỏi lại |
 |---|---|---|
-| What is sold, to whom, and per what unit? | Both identified an AI support agent for SME e-commerce, priced per resolved ticket. | None |
-| Is it profitable? | Both identified $0.249 direct Cost/Job and 74.9% direct gross margin. | “Is overhead included?” |
-| How are customers reached, and why? | Both identified Partner-Led through Haravan because direct sales CAC is unaffordable. | “Has Haravan agreed?” |
+| Bán gì, cho ai, tính tiền theo đơn vị nào? | Cả hai xác định: AI support agent cho SME thương mại điện tử, tính theo ticket giải quyết. | Không |
+| Có lãi không? | Cả hai xác định Cost/Job trực tiếp $0.249 và Gross Margin trực tiếp 74.9%. | “Overhead có được tính chưa?” |
+| Tiếp cận khách qua đâu, vì sao? | Cả hai xác định Partner-Led qua Haravan vì CAC của sales trực tiếp không khả thi. | “Haravan đã đồng ý chưa?” |
 
 **Kết quả mô phỏng:** 2 câu hỏi lại (mục tiêu ≤3). Bản One-Pager tiếp theo cần làm rõ overhead $50/tháng và trạng thái partner chưa xác nhận.
