@@ -15,8 +15,8 @@ Mục đích: kiểm tra giả thuyết sản phẩm, kênh và One-Pager trư�
 
 **Góc nhìn partner:** cần tăng giá trị cho merchant nhưng không muốn tăng gánh nặng triển khai hay hỗ trợ.  
 **Đề xuất được kiểm tra:** AI agent dựng sẵn cho giao hàng, đổi trả, COD và tra cứu đơn; partner nhận playbook onboarding merchant có thể lặp lại và dashboard theo dõi ticket.  
-**Quyết định mô phỏng:** chỉ tiếp cận thật sau khi chuẩn bị brief pilot 3 merchant và điều khoản xử lý dữ liệu.  
-**Người phụ trách / hạn:** Founder — 15/09/2026.
+**Trạng thái:** Haravan — chưa liên hệ; outreach dự kiến 15/09/2026.  
+**Việc cần làm trước outreach:** chuẩn bị brief pilot 3 merchant và điều khoản xử lý dữ liệu.
 
 ## Mô phỏng stranger test
 
