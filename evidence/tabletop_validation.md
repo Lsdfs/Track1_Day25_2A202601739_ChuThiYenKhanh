@@ -18,6 +18,19 @@ Mục đích: kiểm tra giả thuyết sản phẩm, kênh và One-Pager trư�
 **Điểm cần cải thiện:** thêm checklist onboarding 5 phút, template chính sách theo ngành hàng và cảnh báo giới hạn chi tiêu.  
 **Người phụ trách / hạn:** Founder — 15/09/2026.
 
+## Pilot mô phỏng
+
+| Chỉ số | Kết quả mô phỏng |
+|---|---:|
+| Thời lượng | 4 tuần |
+| Merchant tham gia | 3 |
+| Ticket xử lý | 600 |
+| Ticket tự giải quyết | 492 (82%) |
+| Ticket handoff | 108 (18%) |
+| Thời gian tiết kiệm | 49.2 giờ (6 phút/ticket tự giải quyết) |
+
+Kết quả này là mô phỏng dựa trên bộ eval nội bộ 200 ticket; cần thay bằng log pilot thật khi triển khai.
+
 ## Mô phỏng stranger test
 
 Hai persona người đọc độc lập đọc One-Pager trong hai phút.
