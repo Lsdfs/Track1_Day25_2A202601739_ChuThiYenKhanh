@@ -11,12 +11,12 @@ Mục đích: kiểm tra giả thuyết sản phẩm, kênh và One-Pager trư�
 | Quản lý vận hành shop mỹ phẩm | 180 ticket/tuần; nhiều câu hỏi COD | Cần tra cứu đơn hàng và một inbox thống nhất | Nhân viên phải thấy ngay ticket được chuyển tiếp | Thêm handoff qua Zalo OA/Haravan và tóm tắt hội thoại |
 | Founder shop đồ gia dụng | 90 ticket/tuần; 2 nhân viên CSKH | Chỉ trả tiền khi ticket được giải quyết | Cần giới hạn chi tiêu | Tính phí theo ticket giải quyết ($0.99) và đặt cảnh báo/giới hạn tháng |
 
-## Mô phỏng partner: Haravan
+## Mô phỏng PLG onboarding
 
-**Góc nhìn partner:** cần tăng giá trị cho merchant nhưng không muốn tăng gánh nặng triển khai hay hỗ trợ.  
-**Đề xuất được kiểm tra:** AI agent dựng sẵn cho giao hàng, đổi trả, COD và tra cứu đơn; partner nhận playbook onboarding merchant có thể lặp lại và dashboard theo dõi ticket.  
-**Trạng thái:** Haravan — chưa liên hệ; outreach dự kiến 15/09/2026.  
-**Việc cần làm trước outreach:** chuẩn bị brief pilot 3 merchant và điều khoản xử lý dữ liệu.
+**Luồng được kiểm tra:** merchant tạo tài khoản từ landing page, chọn mẫu knowledge base cho giao hàng/đổi trả/COD, thử 20 ticket miễn phí và nhúng widget chat hoặc kết nối Zalo OA.  
+**Giá trị nhận được trước khi mua:** merchant thấy containment, ticket handoff và chi phí theo ticket giải quyết trong dashboard.  
+**Điểm cần cải thiện:** thêm checklist onboarding 5 phút, template chính sách theo ngành hàng và cảnh báo giới hạn chi tiêu.  
+**Người phụ trách / hạn:** Founder — 15/09/2026.
 
 ## Mô phỏng stranger test
 
@@ -26,6 +26,6 @@ Hai persona người đọc độc lập đọc One-Pager trong hai phút.
 |---|---|---|
 | Bán gì, cho ai, tính tiền theo đơn vị nào? | Cả hai xác định: AI support agent cho SME thương mại điện tử, tính theo ticket giải quyết. | Không |
 | Có lãi không? | Cả hai xác định Cost/Job trực tiếp $0.249 và Gross Margin trực tiếp 74.9%. | “Overhead có được tính chưa?” |
-| Tiếp cận khách qua đâu, vì sao? | Cả hai xác định Partner-Led qua Haravan vì CAC của sales trực tiếp không khả thi. | “Haravan đã đồng ý chưa?” |
+| Tiếp cận khách qua đâu, vì sao? | Cả hai xác định PLG qua landing page, widget chat và Zalo OA vì sales trực tiếp không khả thi. | “Tự cài trong bao lâu?” |
 
-**Kết quả mô phỏng:** 2 câu hỏi lại (mục tiêu ≤3). Bản One-Pager tiếp theo cần làm rõ overhead $50/tháng và trạng thái partner chưa xác nhận.
+**Kết quả mô phỏng:** 2 câu hỏi lại (mục tiêu ≤3). Bản One-Pager tiếp theo cần làm rõ overhead $50/tháng và thời gian onboarding tự phục vụ.
