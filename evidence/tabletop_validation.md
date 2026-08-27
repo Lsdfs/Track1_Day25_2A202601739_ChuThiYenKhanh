@@ -31,14 +31,12 @@ Mục đích: kiểm tra giả thuyết sản phẩm, kênh và One-Pager trư�
 
 Kết quả này là mô phỏng dựa trên bộ eval nội bộ 200 ticket; cần thay bằng log pilot thật khi triển khai.
 
-## Mô phỏng stranger test
+## Stranger test cần thực hiện
 
-Hai persona người đọc độc lập đọc One-Pager trong hai phút.
+Đưa One-Pager cho hai bạn cùng lớp đọc trong hai phút, không giải thích trước. Ghi lại câu trả lời cho ba câu sau và số lần họ phải hỏi lại:
 
-| Câu hỏi | Kết quả đọc | Câu hỏi lại |
-|---|---|---|
-| Bán gì, cho ai, tính tiền theo đơn vị nào? | Cả hai xác định: AI support agent cho SME thương mại điện tử, tính theo ticket giải quyết. | Không |
-| Có lãi không? | Cả hai xác định Cost/Job trực tiếp $0.249 và Gross Margin trực tiếp 74.9%. | “Overhead có được tính chưa?” |
-| Tiếp cận khách qua đâu, vì sao? | Cả hai xác định PLG qua landing page, widget chat và Zalo OA vì sales trực tiếp không khả thi. | “Tự cài trong bao lâu?” |
+1. Bán gì, cho ai, tính tiền theo đơn vị nào?
+2. Có lãi không; số nào chứng minh?
+3. Tiếp cận khách qua đâu và vì sao?
 
-**Kết quả mô phỏng:** 2 câu hỏi lại (mục tiêu ≤3). Bản One-Pager tiếp theo cần làm rõ overhead $50/tháng và thời gian onboarding tự phục vụ.
+Mục tiêu: người đọc hỏi lại không quá 3 câu. Người phụ trách: Chu Thị Yến Khanh. Hạn: 15/09/2026.
