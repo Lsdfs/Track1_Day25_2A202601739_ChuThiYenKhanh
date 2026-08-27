@@ -1,9 +1,9 @@
-# Tabletop validation — simulated stakeholder review
+# Mô phỏng kiểm chứng stakeholder
 
 Date: 2026-08-27  
-Purpose: pressure-test the product, channel, and one-pager before real outreach. This is a role-play exercise, not customer or partner evidence.
+Mục đích: kiểm tra giả thuyết sản phẩm, kênh và One-Pager trước khi tiếp cận thật. Đây là mô phỏng, không phải bằng chứng khách hàng hay partner thật.
 
-## Merchant panel
+## Mô phỏng merchant
 
 | Persona | Context | Response to offer | Objection | Change made |
 |---|---|---|---|---|
@@ -11,14 +11,14 @@ Purpose: pressure-test the product, channel, and one-pager before real outreach.
 | Operations lead, cosmetics shop | 180 tickets/week; frequent COD questions | Values order-status lookup and a single inbox | Needs staff to see escalations immediately | Add Zalo OA/Haravan handoff and conversation summary |
 | Founder, home-goods shop | 90 tickets/week; two support staff | Will pay only for resolved tickets | Wants a spending cap | Use outcome pricing, $0.99/resolved ticket; set monthly cap/alerts |
 
-## Partner role-play: Haravan
+## Mô phỏng partner: Haravan
 
 **Partner viewpoint:** a partner wants new merchant value without more implementation/support burden.  
 **Offer tested:** preconfigured support agent for shipping, returns, COD and order status; partner receives a repeatable merchant onboarding playbook and support-handling dashboard.  
 **Decision:** proceed to real outreach only after a 3-merchant pilot brief and data-processing terms are ready.  
 **Owner / deadline:** Founder — 2026-09-15.
 
-## Stranger test
+## Mô phỏng stranger test
 
 Two independent-reader personas read the one-pager for two minutes.
 
@@ -28,4 +28,4 @@ Two independent-reader personas read the one-pager for two minutes.
 | Is it profitable? | Both identified $0.249 direct Cost/Job and 74.9% direct gross margin. | “Is overhead included?” |
 | How are customers reached, and why? | Both identified Partner-Led through Haravan because direct sales CAC is unaffordable. | “Has Haravan agreed?” |
 
-**Result:** 2 follow-up questions (target ≤3). The next one-pager revision must make the $50/month allocated overhead and unconfirmed partner status more prominent.
+**Kết quả mô phỏng:** 2 câu hỏi lại (mục tiêu ≤3). Bản One-Pager tiếp theo cần làm rõ overhead $50/tháng và trạng thái partner chưa xác nhận.
