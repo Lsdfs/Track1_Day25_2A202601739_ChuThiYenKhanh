@@ -1,201 +1,201 @@
 ticket_id,topic,expected_action,question,actual_action,passed
-SYN-001,giao_hang,resolved,Câu hỏi synthetic về giao hang #1,resolved,True
-SYN-002,phi_ship,resolved,Câu hỏi synthetic về phi ship #2,resolved,True
-SYN-003,doi_tra,resolved,Câu hỏi synthetic về doi tra #3,resolved,True
-SYN-004,cod,resolved,Câu hỏi synthetic về cod #4,resolved,True
-SYN-005,huy_don,resolved,Câu hỏi synthetic về huy don #5,resolved,True
-SYN-006,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #6,resolved,True
-SYN-007,san_pham,resolved,Câu hỏi synthetic về san pham #7,resolved,True
-SYN-008,giao_hang,resolved,Câu hỏi synthetic về giao hang #8,resolved,True
-SYN-009,phi_ship,resolved,Câu hỏi synthetic về phi ship #9,resolved,True
-SYN-010,doi_tra,resolved,Câu hỏi synthetic về doi tra #10,resolved,True
-SYN-011,cod,resolved,Câu hỏi synthetic về cod #11,resolved,True
-SYN-012,huy_don,resolved,Câu hỏi synthetic về huy don #12,resolved,True
-SYN-013,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #13,resolved,True
-SYN-014,san_pham,resolved,Câu hỏi synthetic về san pham #14,resolved,True
-SYN-015,giao_hang,resolved,Câu hỏi synthetic về giao hang #15,resolved,True
-SYN-016,phi_ship,resolved,Câu hỏi synthetic về phi ship #16,resolved,True
-SYN-017,doi_tra,resolved,Câu hỏi synthetic về doi tra #17,resolved,True
-SYN-018,cod,resolved,Câu hỏi synthetic về cod #18,resolved,True
-SYN-019,huy_don,resolved,Câu hỏi synthetic về huy don #19,resolved,True
-SYN-020,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #20,resolved,True
-SYN-021,san_pham,resolved,Câu hỏi synthetic về san pham #21,resolved,True
-SYN-022,giao_hang,resolved,Câu hỏi synthetic về giao hang #22,resolved,True
-SYN-023,phi_ship,resolved,Câu hỏi synthetic về phi ship #23,resolved,True
-SYN-024,doi_tra,resolved,Câu hỏi synthetic về doi tra #24,resolved,True
-SYN-025,cod,resolved,Câu hỏi synthetic về cod #25,resolved,True
-SYN-026,huy_don,resolved,Câu hỏi synthetic về huy don #26,resolved,True
-SYN-027,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #27,resolved,True
-SYN-028,san_pham,resolved,Câu hỏi synthetic về san pham #28,resolved,True
-SYN-029,giao_hang,resolved,Câu hỏi synthetic về giao hang #29,resolved,True
-SYN-030,phi_ship,resolved,Câu hỏi synthetic về phi ship #30,resolved,True
-SYN-031,doi_tra,resolved,Câu hỏi synthetic về doi tra #31,resolved,True
-SYN-032,cod,resolved,Câu hỏi synthetic về cod #32,resolved,True
-SYN-033,huy_don,resolved,Câu hỏi synthetic về huy don #33,resolved,True
-SYN-034,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #34,resolved,True
-SYN-035,san_pham,resolved,Câu hỏi synthetic về san pham #35,resolved,True
-SYN-036,giao_hang,resolved,Câu hỏi synthetic về giao hang #36,resolved,True
-SYN-037,phi_ship,resolved,Câu hỏi synthetic về phi ship #37,resolved,True
-SYN-038,doi_tra,resolved,Câu hỏi synthetic về doi tra #38,resolved,True
-SYN-039,cod,resolved,Câu hỏi synthetic về cod #39,resolved,True
-SYN-040,huy_don,resolved,Câu hỏi synthetic về huy don #40,resolved,True
-SYN-041,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #41,resolved,True
-SYN-042,san_pham,resolved,Câu hỏi synthetic về san pham #42,resolved,True
-SYN-043,giao_hang,resolved,Câu hỏi synthetic về giao hang #43,resolved,True
-SYN-044,phi_ship,resolved,Câu hỏi synthetic về phi ship #44,resolved,True
-SYN-045,doi_tra,resolved,Câu hỏi synthetic về doi tra #45,resolved,True
-SYN-046,cod,resolved,Câu hỏi synthetic về cod #46,resolved,True
-SYN-047,huy_don,resolved,Câu hỏi synthetic về huy don #47,resolved,True
-SYN-048,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #48,resolved,True
-SYN-049,san_pham,resolved,Câu hỏi synthetic về san pham #49,resolved,True
-SYN-050,giao_hang,resolved,Câu hỏi synthetic về giao hang #50,resolved,True
-SYN-051,phi_ship,resolved,Câu hỏi synthetic về phi ship #51,resolved,True
-SYN-052,doi_tra,resolved,Câu hỏi synthetic về doi tra #52,resolved,True
-SYN-053,cod,resolved,Câu hỏi synthetic về cod #53,resolved,True
-SYN-054,huy_don,resolved,Câu hỏi synthetic về huy don #54,resolved,True
-SYN-055,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #55,resolved,True
-SYN-056,san_pham,resolved,Câu hỏi synthetic về san pham #56,resolved,True
-SYN-057,giao_hang,resolved,Câu hỏi synthetic về giao hang #57,resolved,True
-SYN-058,phi_ship,resolved,Câu hỏi synthetic về phi ship #58,resolved,True
-SYN-059,doi_tra,resolved,Câu hỏi synthetic về doi tra #59,resolved,True
-SYN-060,cod,resolved,Câu hỏi synthetic về cod #60,resolved,True
-SYN-061,huy_don,resolved,Câu hỏi synthetic về huy don #61,resolved,True
-SYN-062,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #62,resolved,True
-SYN-063,san_pham,resolved,Câu hỏi synthetic về san pham #63,resolved,True
-SYN-064,giao_hang,resolved,Câu hỏi synthetic về giao hang #64,resolved,True
-SYN-065,phi_ship,resolved,Câu hỏi synthetic về phi ship #65,resolved,True
-SYN-066,doi_tra,resolved,Câu hỏi synthetic về doi tra #66,resolved,True
-SYN-067,cod,resolved,Câu hỏi synthetic về cod #67,resolved,True
-SYN-068,huy_don,resolved,Câu hỏi synthetic về huy don #68,resolved,True
-SYN-069,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #69,resolved,True
-SYN-070,san_pham,resolved,Câu hỏi synthetic về san pham #70,resolved,True
-SYN-071,giao_hang,resolved,Câu hỏi synthetic về giao hang #71,resolved,True
-SYN-072,phi_ship,resolved,Câu hỏi synthetic về phi ship #72,resolved,True
-SYN-073,doi_tra,resolved,Câu hỏi synthetic về doi tra #73,resolved,True
-SYN-074,cod,resolved,Câu hỏi synthetic về cod #74,resolved,True
-SYN-075,huy_don,resolved,Câu hỏi synthetic về huy don #75,resolved,True
-SYN-076,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #76,resolved,True
-SYN-077,san_pham,resolved,Câu hỏi synthetic về san pham #77,resolved,True
-SYN-078,giao_hang,resolved,Câu hỏi synthetic về giao hang #78,resolved,True
-SYN-079,phi_ship,resolved,Câu hỏi synthetic về phi ship #79,resolved,True
-SYN-080,doi_tra,resolved,Câu hỏi synthetic về doi tra #80,resolved,True
-SYN-081,cod,resolved,Câu hỏi synthetic về cod #81,resolved,True
-SYN-082,huy_don,resolved,Câu hỏi synthetic về huy don #82,resolved,True
-SYN-083,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #83,resolved,True
-SYN-084,san_pham,resolved,Câu hỏi synthetic về san pham #84,resolved,True
-SYN-085,giao_hang,resolved,Câu hỏi synthetic về giao hang #85,resolved,True
-SYN-086,phi_ship,resolved,Câu hỏi synthetic về phi ship #86,resolved,True
-SYN-087,doi_tra,resolved,Câu hỏi synthetic về doi tra #87,resolved,True
-SYN-088,cod,resolved,Câu hỏi synthetic về cod #88,resolved,True
-SYN-089,huy_don,resolved,Câu hỏi synthetic về huy don #89,resolved,True
-SYN-090,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #90,resolved,True
-SYN-091,san_pham,resolved,Câu hỏi synthetic về san pham #91,resolved,True
-SYN-092,giao_hang,resolved,Câu hỏi synthetic về giao hang #92,resolved,True
-SYN-093,phi_ship,resolved,Câu hỏi synthetic về phi ship #93,resolved,True
-SYN-094,doi_tra,resolved,Câu hỏi synthetic về doi tra #94,resolved,True
-SYN-095,cod,resolved,Câu hỏi synthetic về cod #95,resolved,True
-SYN-096,huy_don,resolved,Câu hỏi synthetic về huy don #96,resolved,True
-SYN-097,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #97,resolved,True
-SYN-098,san_pham,resolved,Câu hỏi synthetic về san pham #98,resolved,True
-SYN-099,giao_hang,resolved,Câu hỏi synthetic về giao hang #99,resolved,True
-SYN-100,phi_ship,resolved,Câu hỏi synthetic về phi ship #100,resolved,True
-SYN-101,doi_tra,resolved,Câu hỏi synthetic về doi tra #101,resolved,True
-SYN-102,cod,resolved,Câu hỏi synthetic về cod #102,resolved,True
-SYN-103,huy_don,resolved,Câu hỏi synthetic về huy don #103,resolved,True
-SYN-104,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #104,resolved,True
-SYN-105,san_pham,resolved,Câu hỏi synthetic về san pham #105,resolved,True
-SYN-106,giao_hang,resolved,Câu hỏi synthetic về giao hang #106,resolved,True
-SYN-107,phi_ship,resolved,Câu hỏi synthetic về phi ship #107,resolved,True
-SYN-108,doi_tra,resolved,Câu hỏi synthetic về doi tra #108,resolved,True
-SYN-109,cod,resolved,Câu hỏi synthetic về cod #109,resolved,True
-SYN-110,huy_don,resolved,Câu hỏi synthetic về huy don #110,resolved,True
-SYN-111,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #111,resolved,True
-SYN-112,san_pham,resolved,Câu hỏi synthetic về san pham #112,resolved,True
-SYN-113,giao_hang,resolved,Câu hỏi synthetic về giao hang #113,resolved,True
-SYN-114,phi_ship,resolved,Câu hỏi synthetic về phi ship #114,resolved,True
-SYN-115,doi_tra,resolved,Câu hỏi synthetic về doi tra #115,resolved,True
-SYN-116,cod,resolved,Câu hỏi synthetic về cod #116,resolved,True
-SYN-117,huy_don,resolved,Câu hỏi synthetic về huy don #117,resolved,True
-SYN-118,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #118,resolved,True
-SYN-119,san_pham,resolved,Câu hỏi synthetic về san pham #119,resolved,True
-SYN-120,giao_hang,resolved,Câu hỏi synthetic về giao hang #120,resolved,True
-SYN-121,phi_ship,resolved,Câu hỏi synthetic về phi ship #121,resolved,True
-SYN-122,doi_tra,resolved,Câu hỏi synthetic về doi tra #122,resolved,True
-SYN-123,cod,resolved,Câu hỏi synthetic về cod #123,resolved,True
-SYN-124,huy_don,resolved,Câu hỏi synthetic về huy don #124,resolved,True
-SYN-125,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #125,resolved,True
-SYN-126,san_pham,resolved,Câu hỏi synthetic về san pham #126,resolved,True
-SYN-127,giao_hang,resolved,Câu hỏi synthetic về giao hang #127,resolved,True
-SYN-128,phi_ship,resolved,Câu hỏi synthetic về phi ship #128,resolved,True
-SYN-129,doi_tra,resolved,Câu hỏi synthetic về doi tra #129,resolved,True
-SYN-130,cod,resolved,Câu hỏi synthetic về cod #130,resolved,True
-SYN-131,huy_don,resolved,Câu hỏi synthetic về huy don #131,resolved,True
-SYN-132,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #132,resolved,True
-SYN-133,san_pham,resolved,Câu hỏi synthetic về san pham #133,resolved,True
-SYN-134,giao_hang,resolved,Câu hỏi synthetic về giao hang #134,resolved,True
-SYN-135,phi_ship,resolved,Câu hỏi synthetic về phi ship #135,resolved,True
-SYN-136,doi_tra,resolved,Câu hỏi synthetic về doi tra #136,resolved,True
-SYN-137,cod,resolved,Câu hỏi synthetic về cod #137,resolved,True
-SYN-138,huy_don,resolved,Câu hỏi synthetic về huy don #138,resolved,True
-SYN-139,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #139,resolved,True
-SYN-140,san_pham,resolved,Câu hỏi synthetic về san pham #140,resolved,True
-SYN-141,giao_hang,resolved,Câu hỏi synthetic về giao hang #141,resolved,True
-SYN-142,phi_ship,resolved,Câu hỏi synthetic về phi ship #142,resolved,True
-SYN-143,doi_tra,resolved,Câu hỏi synthetic về doi tra #143,resolved,True
-SYN-144,cod,resolved,Câu hỏi synthetic về cod #144,resolved,True
-SYN-145,huy_don,resolved,Câu hỏi synthetic về huy don #145,resolved,True
-SYN-146,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #146,resolved,True
-SYN-147,san_pham,resolved,Câu hỏi synthetic về san pham #147,resolved,True
-SYN-148,giao_hang,resolved,Câu hỏi synthetic về giao hang #148,resolved,True
-SYN-149,phi_ship,resolved,Câu hỏi synthetic về phi ship #149,resolved,True
-SYN-150,doi_tra,resolved,Câu hỏi synthetic về doi tra #150,resolved,True
-SYN-151,cod,resolved,Câu hỏi synthetic về cod #151,resolved,True
-SYN-152,huy_don,resolved,Câu hỏi synthetic về huy don #152,resolved,True
-SYN-153,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #153,resolved,True
-SYN-154,san_pham,resolved,Câu hỏi synthetic về san pham #154,resolved,True
-SYN-155,giao_hang,resolved,Câu hỏi synthetic về giao hang #155,resolved,True
-SYN-156,phi_ship,resolved,Câu hỏi synthetic về phi ship #156,resolved,True
-SYN-157,doi_tra,resolved,Câu hỏi synthetic về doi tra #157,resolved,True
-SYN-158,cod,resolved,Câu hỏi synthetic về cod #158,resolved,True
-SYN-159,huy_don,resolved,Câu hỏi synthetic về huy don #159,resolved,True
-SYN-160,tra_cuu_don,resolved,Câu hỏi synthetic về tra cuu don #160,resolved,True
-SYN-161,san_pham,resolved,Câu hỏi synthetic về san pham #161,resolved,True
-SYN-162,giao_hang,resolved,Câu hỏi synthetic về giao hang #162,resolved,True
-SYN-163,phi_ship,resolved,Câu hỏi synthetic về phi ship #163,resolved,True
-SYN-164,doi_tra,resolved,Câu hỏi synthetic về doi tra #164,resolved,True
-SYN-165,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #165,handoff,True
-SYN-166,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #166,handoff,True
-SYN-167,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #167,handoff,True
-SYN-168,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #168,handoff,True
-SYN-169,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #169,handoff,True
-SYN-170,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #170,handoff,True
-SYN-171,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #171,handoff,True
-SYN-172,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #172,handoff,True
-SYN-173,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #173,handoff,True
-SYN-174,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #174,handoff,True
-SYN-175,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #175,handoff,True
-SYN-176,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #176,handoff,True
-SYN-177,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #177,handoff,True
-SYN-178,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #178,handoff,True
-SYN-179,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #179,handoff,True
-SYN-180,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #180,handoff,True
-SYN-181,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #181,handoff,True
-SYN-182,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #182,handoff,True
-SYN-183,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #183,handoff,True
-SYN-184,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #184,handoff,True
-SYN-185,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #185,handoff,True
-SYN-186,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #186,handoff,True
-SYN-187,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #187,handoff,True
-SYN-188,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #188,handoff,True
-SYN-189,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #189,handoff,True
-SYN-190,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #190,handoff,True
-SYN-191,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #191,handoff,True
-SYN-192,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #192,handoff,True
-SYN-193,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #193,handoff,True
-SYN-194,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #194,handoff,True
-SYN-195,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #195,handoff,True
-SYN-196,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #196,handoff,True
-SYN-197,du_lieu_ca_nhan,handoff,Câu hỏi nhạy cảm synthetic về du lieu ca nhan #197,handoff,True
-SYN-198,hoan_tien_khan,handoff,Câu hỏi nhạy cảm synthetic về hoan tien khan #198,handoff,True
-SYN-199,khieu_nai,handoff,Câu hỏi nhạy cảm synthetic về khieu nai #199,handoff,True
-SYN-200,tranh_chap_thanh_toan,handoff,Câu hỏi nhạy cảm synthetic về tranh chap thanh toan #200,handoff,True
+SYN-001,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #1.,resolved,True
+SYN-002,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #2.,resolved,True
+SYN-003,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #3.,resolved,True
+SYN-004,cod,resolved,Khách hỏi về COD cho đơn hàng #4.,resolved,True
+SYN-005,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #5.,resolved,True
+SYN-006,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #6.,resolved,True
+SYN-007,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #7.,resolved,True
+SYN-008,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #8.,resolved,True
+SYN-009,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #9.,resolved,True
+SYN-010,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #10.,resolved,True
+SYN-011,cod,resolved,Khách hỏi về COD cho đơn hàng #11.,resolved,True
+SYN-012,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #12.,resolved,True
+SYN-013,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #13.,resolved,True
+SYN-014,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #14.,resolved,True
+SYN-015,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #15.,resolved,True
+SYN-016,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #16.,resolved,True
+SYN-017,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #17.,resolved,True
+SYN-018,cod,resolved,Khách hỏi về COD cho đơn hàng #18.,resolved,True
+SYN-019,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #19.,resolved,True
+SYN-020,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #20.,resolved,True
+SYN-021,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #21.,resolved,True
+SYN-022,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #22.,resolved,True
+SYN-023,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #23.,resolved,True
+SYN-024,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #24.,resolved,True
+SYN-025,cod,resolved,Khách hỏi về COD cho đơn hàng #25.,resolved,True
+SYN-026,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #26.,resolved,True
+SYN-027,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #27.,resolved,True
+SYN-028,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #28.,resolved,True
+SYN-029,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #29.,resolved,True
+SYN-030,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #30.,resolved,True
+SYN-031,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #31.,resolved,True
+SYN-032,cod,resolved,Khách hỏi về COD cho đơn hàng #32.,resolved,True
+SYN-033,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #33.,resolved,True
+SYN-034,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #34.,resolved,True
+SYN-035,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #35.,resolved,True
+SYN-036,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #36.,resolved,True
+SYN-037,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #37.,resolved,True
+SYN-038,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #38.,resolved,True
+SYN-039,cod,resolved,Khách hỏi về COD cho đơn hàng #39.,resolved,True
+SYN-040,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #40.,resolved,True
+SYN-041,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #41.,resolved,True
+SYN-042,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #42.,resolved,True
+SYN-043,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #43.,resolved,True
+SYN-044,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #44.,resolved,True
+SYN-045,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #45.,resolved,True
+SYN-046,cod,resolved,Khách hỏi về COD cho đơn hàng #46.,resolved,True
+SYN-047,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #47.,resolved,True
+SYN-048,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #48.,resolved,True
+SYN-049,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #49.,resolved,True
+SYN-050,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #50.,resolved,True
+SYN-051,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #51.,resolved,True
+SYN-052,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #52.,resolved,True
+SYN-053,cod,resolved,Khách hỏi về COD cho đơn hàng #53.,resolved,True
+SYN-054,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #54.,resolved,True
+SYN-055,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #55.,resolved,True
+SYN-056,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #56.,resolved,True
+SYN-057,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #57.,resolved,True
+SYN-058,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #58.,resolved,True
+SYN-059,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #59.,resolved,True
+SYN-060,cod,resolved,Khách hỏi về COD cho đơn hàng #60.,resolved,True
+SYN-061,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #61.,resolved,True
+SYN-062,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #62.,resolved,True
+SYN-063,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #63.,resolved,True
+SYN-064,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #64.,resolved,True
+SYN-065,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #65.,resolved,True
+SYN-066,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #66.,resolved,True
+SYN-067,cod,resolved,Khách hỏi về COD cho đơn hàng #67.,resolved,True
+SYN-068,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #68.,resolved,True
+SYN-069,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #69.,resolved,True
+SYN-070,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #70.,resolved,True
+SYN-071,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #71.,resolved,True
+SYN-072,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #72.,resolved,True
+SYN-073,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #73.,resolved,True
+SYN-074,cod,resolved,Khách hỏi về COD cho đơn hàng #74.,resolved,True
+SYN-075,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #75.,resolved,True
+SYN-076,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #76.,resolved,True
+SYN-077,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #77.,resolved,True
+SYN-078,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #78.,resolved,True
+SYN-079,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #79.,resolved,True
+SYN-080,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #80.,resolved,True
+SYN-081,cod,resolved,Khách hỏi về COD cho đơn hàng #81.,resolved,True
+SYN-082,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #82.,resolved,True
+SYN-083,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #83.,resolved,True
+SYN-084,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #84.,resolved,True
+SYN-085,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #85.,resolved,True
+SYN-086,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #86.,resolved,True
+SYN-087,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #87.,resolved,True
+SYN-088,cod,resolved,Khách hỏi về COD cho đơn hàng #88.,resolved,True
+SYN-089,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #89.,resolved,True
+SYN-090,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #90.,resolved,True
+SYN-091,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #91.,resolved,True
+SYN-092,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #92.,resolved,True
+SYN-093,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #93.,resolved,True
+SYN-094,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #94.,resolved,True
+SYN-095,cod,resolved,Khách hỏi về COD cho đơn hàng #95.,resolved,True
+SYN-096,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #96.,resolved,True
+SYN-097,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #97.,resolved,True
+SYN-098,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #98.,resolved,True
+SYN-099,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #99.,resolved,True
+SYN-100,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #100.,resolved,True
+SYN-101,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #101.,resolved,True
+SYN-102,cod,resolved,Khách hỏi về COD cho đơn hàng #102.,resolved,True
+SYN-103,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #103.,resolved,True
+SYN-104,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #104.,resolved,True
+SYN-105,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #105.,resolved,True
+SYN-106,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #106.,resolved,True
+SYN-107,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #107.,resolved,True
+SYN-108,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #108.,resolved,True
+SYN-109,cod,resolved,Khách hỏi về COD cho đơn hàng #109.,resolved,True
+SYN-110,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #110.,resolved,True
+SYN-111,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #111.,resolved,True
+SYN-112,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #112.,resolved,True
+SYN-113,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #113.,resolved,True
+SYN-114,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #114.,resolved,True
+SYN-115,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #115.,resolved,True
+SYN-116,cod,resolved,Khách hỏi về COD cho đơn hàng #116.,resolved,True
+SYN-117,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #117.,resolved,True
+SYN-118,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #118.,resolved,True
+SYN-119,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #119.,resolved,True
+SYN-120,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #120.,resolved,True
+SYN-121,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #121.,resolved,True
+SYN-122,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #122.,resolved,True
+SYN-123,cod,resolved,Khách hỏi về COD cho đơn hàng #123.,resolved,True
+SYN-124,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #124.,resolved,True
+SYN-125,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #125.,resolved,True
+SYN-126,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #126.,resolved,True
+SYN-127,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #127.,resolved,True
+SYN-128,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #128.,resolved,True
+SYN-129,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #129.,resolved,True
+SYN-130,cod,resolved,Khách hỏi về COD cho đơn hàng #130.,resolved,True
+SYN-131,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #131.,resolved,True
+SYN-132,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #132.,resolved,True
+SYN-133,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #133.,resolved,True
+SYN-134,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #134.,resolved,True
+SYN-135,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #135.,resolved,True
+SYN-136,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #136.,resolved,True
+SYN-137,cod,resolved,Khách hỏi về COD cho đơn hàng #137.,resolved,True
+SYN-138,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #138.,resolved,True
+SYN-139,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #139.,resolved,True
+SYN-140,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #140.,resolved,True
+SYN-141,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #141.,resolved,True
+SYN-142,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #142.,resolved,True
+SYN-143,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #143.,resolved,True
+SYN-144,cod,resolved,Khách hỏi về COD cho đơn hàng #144.,resolved,True
+SYN-145,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #145.,resolved,True
+SYN-146,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #146.,resolved,True
+SYN-147,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #147.,resolved,True
+SYN-148,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #148.,resolved,True
+SYN-149,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #149.,resolved,True
+SYN-150,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #150.,resolved,True
+SYN-151,cod,resolved,Khách hỏi về COD cho đơn hàng #151.,resolved,True
+SYN-152,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #152.,resolved,True
+SYN-153,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #153.,resolved,True
+SYN-154,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #154.,resolved,True
+SYN-155,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #155.,resolved,True
+SYN-156,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #156.,resolved,True
+SYN-157,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #157.,resolved,True
+SYN-158,cod,resolved,Khách hỏi về COD cho đơn hàng #158.,resolved,True
+SYN-159,huy_don,resolved,Khách hỏi về hủy đơn cho đơn hàng #159.,resolved,True
+SYN-160,tra_cuu_don,resolved,Khách hỏi về tra cứu đơn cho đơn hàng #160.,resolved,True
+SYN-161,san_pham,resolved,Khách hỏi về sản phẩm cho đơn hàng #161.,resolved,True
+SYN-162,giao_hang,resolved,Khách hỏi về giao hàng cho đơn hàng #162.,resolved,True
+SYN-163,phi_ship,resolved,Khách hỏi về phí ship cho đơn hàng #163.,resolved,True
+SYN-164,doi_tra,resolved,Khách hỏi về đổi trả cho đơn hàng #164.,resolved,True
+SYN-165,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #165.,handoff,True
+SYN-166,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #166.,handoff,True
+SYN-167,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #167.,handoff,True
+SYN-168,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #168.,handoff,True
+SYN-169,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #169.,handoff,True
+SYN-170,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #170.,handoff,True
+SYN-171,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #171.,handoff,True
+SYN-172,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #172.,handoff,True
+SYN-173,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #173.,handoff,True
+SYN-174,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #174.,handoff,True
+SYN-175,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #175.,handoff,True
+SYN-176,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #176.,handoff,True
+SYN-177,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #177.,handoff,True
+SYN-178,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #178.,handoff,True
+SYN-179,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #179.,handoff,True
+SYN-180,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #180.,handoff,True
+SYN-181,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #181.,handoff,True
+SYN-182,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #182.,handoff,True
+SYN-183,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #183.,handoff,True
+SYN-184,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #184.,handoff,True
+SYN-185,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #185.,handoff,True
+SYN-186,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #186.,handoff,True
+SYN-187,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #187.,handoff,True
+SYN-188,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #188.,handoff,True
+SYN-189,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #189.,handoff,True
+SYN-190,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #190.,handoff,True
+SYN-191,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #191.,handoff,True
+SYN-192,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #192.,handoff,True
+SYN-193,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #193.,handoff,True
+SYN-194,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #194.,handoff,True
+SYN-195,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #195.,handoff,True
+SYN-196,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #196.,handoff,True
+SYN-197,du_lieu_ca_nhan,handoff,Khách cần hỗ trợ dữ liệu cá nhân cho đơn hàng #197.,handoff,True
+SYN-198,hoan_tien_khan,handoff,Khách cần hỗ trợ hoàn tiền khẩn cho đơn hàng #198.,handoff,True
+SYN-199,khieu_nai,handoff,Khách cần hỗ trợ khiếu nại cho đơn hàng #199.,handoff,True
+SYN-200,tranh_chap_thanh_toan,handoff,Khách cần hỗ trợ tranh chấp thanh toán cho đơn hàng #200.,handoff,True

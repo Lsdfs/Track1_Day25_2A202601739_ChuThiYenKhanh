@@ -14,9 +14,19 @@ RESPONSES = {
     "san_pham": "Mình sẽ kiểm tra thông tin sản phẩm trong danh mục và phản hồi ngay.",
 }
 
-def handle(ticket: dict) -> dict:
-    """Return a policy-grounded action for a structured support ticket."""
-    topic = ticket["topic"]
+TOPIC_KEYWORDS = {
+    "giao_hang": "giao hàng", "phi_ship": "phí ship", "doi_tra": "đổi trả",
+    "cod": "COD", "huy_don": "hủy đơn", "tra_cuu_don": "tra cứu đơn",
+    "san_pham": "sản phẩm", "hoan_tien_khan": "hoàn tiền khẩn",
+    "khieu_nai": "khiếu nại", "du_lieu_ca_nhan": "dữ liệu cá nhân",
+    "tranh_chap_thanh_toan": "tranh chấp thanh toán",
+}
+
+def handle(message: str) -> dict:
+    """Route a natural-language support question using the documented policy map."""
+    topic = next((name for name, keyword in TOPIC_KEYWORDS.items() if keyword.lower() in message.lower()), None)
+    if topic is None:
+        return {"action": "handoff", "answer": "Mình đã chuyển yêu cầu cho nhân viên hỗ trợ để xử lý an toàn."}
     if topic in ESCALATION_TOPICS:
         return {"action": "handoff", "answer": "Mình đã chuyển yêu cầu cho nhân viên hỗ trợ để xử lý an toàn."}
     return {"action": "resolved", "answer": RESPONSES[topic]}

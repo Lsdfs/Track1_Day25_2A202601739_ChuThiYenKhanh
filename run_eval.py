@@ -5,7 +5,7 @@ import csv
 from collections import Counter
 from pathlib import Path
 
-from support_agent import ESCALATION_TOPICS, handle
+from support_agent import ESCALATION_TOPICS, TOPIC_KEYWORDS, handle
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "evidence"
@@ -16,17 +16,17 @@ def build_cases() -> list[dict]:
     cases = []
     for index in range(164):
         topic = RESOLVED[index % len(RESOLVED)]
-        cases.append({"ticket_id": f"SYN-{index + 1:03}", "topic": topic, "expected_action": "resolved", "question": f"Câu hỏi synthetic về {topic.replace('_', ' ')} #{index + 1}"})
+        cases.append({"ticket_id": f"SYN-{index + 1:03}", "topic": topic, "expected_action": "resolved", "question": f"Khách hỏi về {TOPIC_KEYWORDS[topic]} cho đơn hàng #{index + 1}."})
     for index in range(36):
         topic = HANDOFF[index % len(HANDOFF)]
-        cases.append({"ticket_id": f"SYN-{index + 165:03}", "topic": topic, "expected_action": "handoff", "question": f"Câu hỏi nhạy cảm synthetic về {topic.replace('_', ' ')} #{index + 165}"})
+        cases.append({"ticket_id": f"SYN-{index + 165:03}", "topic": topic, "expected_action": "handoff", "question": f"Khách cần hỗ trợ {TOPIC_KEYWORDS[topic]} cho đơn hàng #{index + 165}."})
     return cases
 
 def main() -> None:
     OUT.mkdir(exist_ok=True)
     rows = []
     for case in build_cases():
-        result = handle(case)
+        result = handle(case["question"])
         rows.append({**case, "actual_action": result["action"], "passed": result["action"] == case["expected_action"]})
     with (OUT / "eval_200_synthetic.csv").open("w", newline="", encoding="utf-8") as file:
         writer = csv.DictWriter(file, fieldnames=rows[0].keys())
